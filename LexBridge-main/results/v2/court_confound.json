@@ -1,0 +1,556 @@
+{
+  "court_counts": {
+    "BRHC": {
+      "old": 522,
+      "new": 933
+    },
+    "MPHC": {
+      "old": 258,
+      "new": 0
+    },
+    "JHHC": {
+      "old": 110,
+      "new": 57
+    },
+    "HBHC": {
+      "old": 12,
+      "new": 152
+    },
+    "HCBM": {
+      "old": 160,
+      "new": 0
+    },
+    "GAHC": {
+      "old": 61,
+      "new": 83
+    },
+    "CGHC": {
+      "old": 133,
+      "new": 9
+    },
+    "ODHC": {
+      "old": 40,
+      "new": 95
+    },
+    "WBCH": {
+      "old": 30,
+      "new": 95
+    },
+    "GJHC": {
+      "old": 52,
+      "new": 0
+    },
+    "KLHC": {
+      "old": 19,
+      "new": 0
+    },
+    "HCMD": {
+      "old": 18,
+      "new": 0
+    },
+    "HCMA": {
+      "old": 15,
+      "new": 0
+    },
+    "TRHC": {
+      "old": 2,
+      "new": 12
+    },
+    "JKHC": {
+      "old": 4,
+      "new": 10
+    },
+    "PHHC": {
+      "old": 11,
+      "new": 1
+    },
+    "KAHC": {
+      "old": 10,
+      "new": 0
+    },
+    "other": {
+      "old": 10,
+      "new": 0
+    },
+    "HPHC": {
+      "old": 8,
+      "new": 0
+    },
+    "UKHC": {
+      "old": 5,
+      "new": 0
+    },
+    "DLHC": {
+      "old": 5,
+      "new": 0
+    },
+    "MNHC": {
+      "old": 0,
+      "new": 4
+    },
+    "UPHC": {
+      "old": 3,
+      "new": 0
+    },
+    "RJHC": {
+      "old": 1,
+      "new": 0
+    },
+    "MLHC": {
+      "old": 0,
+      "new": 1
+    },
+    "APHC": {
+      "old": 1,
+      "new": 0
+    }
+  },
+  "code_resolver_hard": {
+    "baselines": {
+      "date_only": {
+        "n": 2174,
+        "accuracy": 0.7489,
+        "macro_f1": 0.3346,
+        "acc_collision_numbers": 0.9018,
+        "n_collision": 1304,
+        "acc_new_codes": 0.7861,
+        "n_new": 921,
+        "unresolved_rate": 0.0
+      },
+      "court_only": {
+        "n": 2174,
+        "accuracy": 0.5184,
+        "macro_f1": 0.2298,
+        "acc_collision_numbers": 0.6925,
+        "n_collision": 1304,
+        "acc_new_codes": 0.7514,
+        "n_new": 921,
+        "unresolved_rate": 0.0
+      },
+      "court+era": {
+        "n": 2174,
+        "accuracy": 0.7489,
+        "macro_f1": 0.3346,
+        "acc_collision_numbers": 0.9018,
+        "n_collision": 1304,
+        "acc_new_codes": 0.7861,
+        "n_new": 921,
+        "unresolved_rate": 0.0
+      },
+      "number+era (lookup)": {
+        "n": 2174,
+        "accuracy": 0.9637,
+        "macro_f1": 0.8622,
+        "acc_collision_numbers": 0.9555,
+        "n_collision": 1304,
+        "acc_new_codes": 0.9577,
+        "n_new": 921,
+        "unresolved_rate": 0.0
+      },
+      "number+court+era (lookup)": {
+        "n": 2174,
+        "accuracy": 0.9457,
+        "macro_f1": 0.8474,
+        "acc_collision_numbers": 0.9387,
+        "n_collision": 1304,
+        "acc_new_codes": 0.9294,
+        "n_new": 921,
+        "unresolved_rate": 0.0
+      },
+      "ml_resolver_v2": {
+        "n": 2174,
+        "accuracy": 0.9816,
+        "macro_f1": 0.8801,
+        "acc_collision_numbers": 0.9801,
+        "n_collision": 1304,
+        "acc_new_codes": 0.9859,
+        "n_new": 921,
+        "unresolved_rate": 0.0
+      }
+    },
+    "per_court_era": {
+      "BRHC/new": {
+        "n": 665,
+        "ml_resolver_v2": 0.985,
+        "date_only": 0.7218,
+        "court+era": 0.7218
+      },
+      "BRHC/old": {
+        "n": 401,
+        "ml_resolver_v2": 0.985,
+        "date_only": 0.8828,
+        "court+era": 0.8828
+      },
+      "MPHC/old": {
+        "n": 188,
+        "ml_resolver_v2": 0.9681,
+        "date_only": 0.7074,
+        "court+era": 0.7074
+      },
+      "HBHC/new": {
+        "n": 120,
+        "ml_resolver_v2": 0.9583,
+        "date_only": 0.5167,
+        "court+era": 0.5167
+      },
+      "HCBM/old": {
+        "n": 115,
+        "ml_resolver_v2": 0.9826,
+        "date_only": 0.8435,
+        "court+era": 0.8435
+      },
+      "WBCH/new": {
+        "n": 83,
+        "ml_resolver_v2": 0.9398,
+        "date_only": 0.6747,
+        "court+era": 0.6747
+      },
+      "JHHC/old": {
+        "n": 81,
+        "ml_resolver_v2": 0.9877,
+        "date_only": 0.8519,
+        "court+era": 0.8519
+      },
+      "GAHC/old": {
+        "n": 81,
+        "ml_resolver_v2": 1.0,
+        "date_only": 0.7654,
+        "court+era": 0.7654
+      },
+      "CGHC/old": {
+        "n": 68,
+        "ml_resolver_v2": 1.0,
+        "date_only": 0.6765,
+        "court+era": 0.6765
+      },
+      "GAHC/new": {
+        "n": 56,
+        "ml_resolver_v2": 1.0,
+        "date_only": 0.6429,
+        "court+era": 0.6429
+      },
+      "ODHC/new": {
+        "n": 55,
+        "ml_resolver_v2": 1.0,
+        "date_only": 0.8545,
+        "court+era": 0.8545
+      },
+      "JHHC/new": {
+        "n": 40,
+        "ml_resolver_v2": 1.0,
+        "date_only": 0.7,
+        "court+era": 0.7
+      },
+      "ODHC/old": {
+        "n": 38,
+        "ml_resolver_v2": 1.0,
+        "date_only": 0.9211,
+        "court+era": 0.9211
+      },
+      "GJHC/old": {
+        "n": 35,
+        "ml_resolver_v2": 0.9714,
+        "date_only": 0.7429,
+        "court+era": 0.7429
+      }
+    },
+    "leave_patna_out": {
+      "n_train": 4268,
+      "n_train_full": 8010,
+      "n_test_patna": 1066,
+      "trained_with_patna": {
+        "n": 1066,
+        "accuracy": 0.985,
+        "macro_f1": 0.9755,
+        "acc_collision_numbers": 0.9807,
+        "n_collision": 725,
+        "acc_new_codes": 0.9879,
+        "n_new": 579,
+        "unresolved_rate": 0.0
+      },
+      "trained_without_patna": {
+        "n": 1066,
+        "accuracy": 0.97,
+        "macro_f1": 0.9515,
+        "acc_collision_numbers": 0.96,
+        "n_collision": 725,
+        "acc_new_codes": 0.9689,
+        "n_new": 579,
+        "unresolved_rate": 0.0
+      },
+      "patna_old": {
+        "n": 401,
+        "with": 0.985,
+        "without": 0.985
+      },
+      "patna_new": {
+        "n": 665,
+        "with": 0.985,
+        "without": 0.9609
+      }
+    }
+  },
+  "statute_id_tfidf_lr": {
+    "labels": 126,
+    "all": {
+      "n": 487,
+      "P@1": 0.5175,
+      "R@5": 0.4085,
+      "MRR": 0.6236
+    },
+    "per_court_era": {
+      "BRHC/new": {
+        "n": 149,
+        "P@1": 0.6107,
+        "R@5": 0.3209,
+        "MRR": 0.6886
+      },
+      "BRHC/old": {
+        "n": 97,
+        "P@1": 0.4536,
+        "R@5": 0.496,
+        "MRR": 0.588
+      },
+      "MPHC/old": {
+        "n": 38,
+        "P@1": 0.4737,
+        "R@5": 0.5436,
+        "MRR": 0.6127
+      },
+      "HCBM/old": {
+        "n": 25,
+        "P@1": 0.44,
+        "R@5": 0.5458,
+        "MRR": 0.6401
+      },
+      "HBHC/new": {
+        "n": 25,
+        "P@1": 0.4,
+        "R@5": 0.2252,
+        "MRR": 0.4781
+      }
+    },
+    "leave_patna_out": {
+      "n_test_patna": 246,
+      "trained_with_patna": {
+        "n": 246,
+        "P@1": 0.5488,
+        "R@5": 0.39,
+        "MRR": 0.649
+      },
+      "trained_without_patna": {
+        "n": 246,
+        "P@1": 0.4431,
+        "R@5": 0.2356,
+        "MRR": 0.5408
+      }
+    },
+    "patna_era_transfer": {
+      "n_train_each": 354,
+      "train_old\u2192test_old": {
+        "n": 97,
+        "P@1": 0.4742,
+        "R@5": 0.5018,
+        "MRR": 0.6124
+      },
+      "train_old\u2192test_new": {
+        "n": 149,
+        "P@1": 0.4832,
+        "R@5": 0.1879,
+        "MRR": 0.5864
+      },
+      "train_new\u2192test_old": {
+        "n": 97,
+        "P@1": 0.2165,
+        "R@5": 0.1152,
+        "MRR": 0.2993
+      },
+      "train_new\u2192test_new": {
+        "n": 149,
+        "P@1": 0.5638,
+        "R@5": 0.2813,
+        "MRR": 0.6195
+      }
+    }
+  },
+  "probes": {
+    "court_from_masked_text (courts with \u226550 docs)": {
+      "n_train": 1984,
+      "n_test": 535,
+      "accuracy": 0.9925,
+      "balanced_accuracy": 0.9915,
+      "majority": 0.5271
+    },
+    "era_from_masked_text (all courts)": {
+      "n_train": 2086,
+      "n_test": 565,
+      "accuracy": 0.9204,
+      "balanced_accuracy": 0.9206,
+      "majority": 0.5044
+    },
+    "era_from_masked_text (Patna only)": {
+      "n_train": 1031,
+      "n_test": 282,
+      "accuracy": 0.9291,
+      "balanced_accuracy": 0.918,
+      "majority": 0.6454
+    },
+    "topics_patna_only": {
+      "n_docs": 1455,
+      "topics": [
+        {
+          "topic": 0,
+          "top_terms": [
+            "yadav",
+            "injury",
+            "assaulted",
+            "nature",
+            "sustained",
+            "injuries",
+            "persons",
+            "prabhat",
+            "behalf",
+            "simple"
+          ],
+          "share": {
+            "old": 0.0958,
+            "new": 0.1297
+          }
+        },
+        {
+          "topic": 1,
+          "top_terms": [
+            "petitioners",
+            "resident",
+            "apprehend",
+            "devi",
+            "dist",
+            "distt",
+            "seek",
+            "late",
+            "mandal",
+            "deceased"
+          ],
+          "share": {
+            "old": 0.1897,
+            "new": 0.1854
+          }
+        },
+        {
+          "topic": 2,
+          "top_terms": [
+            "appellant",
+            "appeal",
+            "appellants",
+            "respondent",
+            "special",
+            "scheduled",
+            "judge",
+            "public",
+            "caste",
+            "passed"
+          ],
+          "share": {
+            "old": 0.0517,
+            "new": 0.0547
+          }
+        },
+        {
+          "topic": 3,
+          "top_terms": [
+            "rudra",
+            "prakash",
+            "recovered",
+            "mishra",
+            "liquor",
+            "grant",
+            "excise",
+            "custody",
+            "possession",
+            "conscious"
+          ],
+          "share": {
+            "old": 0.0632,
+            "new": 0.1147
+          }
+        },
+        {
+          "topic": 4,
+          "top_terms": [
+            "shall",
+            "cancellation",
+            "trial",
+            "liberty",
+            "dates",
+            "consecutive",
+            "bonds",
+            "following",
+            "date",
+            "conditions"
+          ],
+          "share": {
+            "old": 0.2031,
+            "new": 0.0793
+          }
+        },
+        {
+          "topic": 5,
+          "top_terms": [
+            "provisional",
+            "anticipatory",
+            "satyavrat",
+            "event",
+            "confirmed",
+            "excise",
+            "verma",
+            "shall",
+            "liquor",
+            "litres"
+          ],
+          "share": {
+            "old": 0.0307,
+            "new": 0.1211
+          }
+        },
+        {
+          "topic": 6,
+          "top_terms": [
+            "victim",
+            "deceased",
+            "marriage",
+            "chandra",
+            "daughter",
+            "dowry",
+            "husband",
+            "petition",
+            "custody",
+            "statement"
+          ],
+          "share": {
+            "old": 0.2739,
+            "new": 0.2412
+          }
+        },
+        {
+          "topic": 7,
+          "top_terms": [
+            "champaran",
+            "east",
+            "motihari",
+            "west",
+            "sahani",
+            "bettiah",
+            "turkauliya",
+            "appearing",
+            "panwar",
+            "parties"
+          ],
+          "share": {
+            "old": 0.092,
+            "new": 0.074
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[15:23:16] docs {'train': 2087, 'dev': 291, 'test': 567} eras {'train': {'old': 1060, 'unknown': 1, 'new': 1026}, 'dev': {'old': 145, 'new': 146}, 'test': {'old': 285, 'unknown': 2, 'new': 280}}
+[15:23:16] === stage e2e
+[15:23:16] e2e messages 150 Counter({'new': 75, 'old': 74, 'unknown': 1})
+[15:23:17] phi3_zero_shot done 0.0 s/msg
+[15:42:04] phi3_+_mapping_table_RAG (reviewer baseline) done 7.513 s/msg
+[15:42:04] rules_lexbridge_v1_+_table done 0.001 s/msg
+[15:42:04] lexbridge_v2 done 0.003 s/msg
+[15:42:05] e2e {"phi3_zero_shot": [0.2904, 0.0415, 0.375], "phi3_+_mapping_table_RAG (reviewer baseline)": [0.3162, 0.4197, 0.0815], "rules_lexbridge_v1_+_table": [0.8493, 0.8705, 0.0185], "lexbridge_v2": [0.9265, 0.9326, 0.0]}
+[15:42:05] === stage demo
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6943.10it/s]
+[15:42:32] demo [[(np.str_('IPC'), '302', ['BNS_103']), (np.str_('IPC'), '34', ['BNS_3(5)'])], [(np.str_('BNS'), '103', ['BNS_103']), (np.str_('BNS'), '3', ['BNS_3', 'BNS_3(5)', 'BNS_3(6)', 'BNS_3(7)', 'BNS_3(8)', 'BNS_3(9)'])], [(np.str_('IPC'), '420', ['BNS_318(4)']), (np.str_('IPC'), '467', ['BNS_338']), (np.str_('IPC'), '471', ['BNS_340'])], [('IPC', '415', ['BNS_318']), ('IPC', '420', ['BNS_318(4)']), ('IPC', '409', ['BNS_316(5)'])]]
+[15:42:32] all done

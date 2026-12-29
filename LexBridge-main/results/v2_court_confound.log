@@ -1,0 +1,114 @@
+A baselines {'date_only': 0.7489, 'court_only': 0.5184, 'court+era': 0.7489, 'number+era (lookup)': 0.9637, 'number+court+era (lookup)': 0.9457, 'ml_resolver_v2': 0.9816}
+A per court/era {'BRHC/new': {'n': 665, 'ml_resolver_v2': 0.985, 'date_only': 0.7218, 'court+era': 0.7218}, 'BRHC/old': {'n': 401, 'ml_resolver_v2': 0.985, 'date_only': 0.8828, 'court+era': 0.8828}, 'MPHC/old': {'n': 188, 'ml_resolver_v2': 0.9681, 'date_only': 0.7074, 'court+era': 0.7074}, 'HBHC/new': {'n': 120, 'ml_resolver_v2': 0.9583, 'date_only': 0.5167, 'court+era': 0.5167}, 'HCBM/old': {'n': 115, 'ml_resolver_v2': 0.9826, 'date_only': 0.8435, 'court+era': 0.8435}, 'WBCH/new': {'n': 83, 'ml_resolver_v2': 0.9398, 'date_only': 0.6747, 'court+era': 0.6747}, 'JHHC/old': {'n': 81, 'ml_resolver_v2': 0.9877, 'date_only': 0.8519, 'court+era': 0.8519}, 'GAHC/old': {'n': 81, 'ml_resolver_v2': 1.0, 'date_only': 0.7654, 'court+era': 0.7654}, 'CGHC/old': {'n': 68, 'ml_resolver_v2': 1.0, 'date_only': 0.6765, 'court+era': 0.6765}, 'GAHC/new': {'n': 56, 'ml_resolver_v2': 1.0, 'date_only': 0.6429, 'court+era': 0.6429}, 'ODHC/new': {'n': 55, 'ml_resolver_v2': 1.0, 'date_only': 0.8545, 'court+era': 0.8545}, 'JHHC/new': {'n': 40, 'ml_resolver_v2': 1.0, 'date_only': 0.7, 'court+era': 0.7}, 'ODHC/old': {'n': 38, 'ml_resolver_v2': 1.0, 'date_only': 0.9211, 'court+era': 0.9211}, 'GJHC/old': {'n': 35, 'ml_resolver_v2': 0.9714, 'date_only': 0.7429, 'court+era': 0.7429}}
+A leave-Patna-out 0.985 0.97
+B per court/era {'BRHC/new': 0.6107, 'BRHC/old': 0.4536, 'MPHC/old': 0.4737, 'HCBM/old': 0.44, 'HBHC/new': 0.4}
+B leave-Patna-out 0.5488 0.4431
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 0 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 1 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 3 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 6 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 14 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 15 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 18 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 24 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 23 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 32 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 33 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 36 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 37 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 38 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 39 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 40 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 41 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 42 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 30 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 48 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 49 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 50 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 64 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 47 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 72 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 73 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 66 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 59 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 68 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 75 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 62 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 81 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 82 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 78 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 84 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 87 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 98 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 99 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 113 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 92 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 93 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 94 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 95 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 107 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 108 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 115 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 116 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 102 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 103 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 122 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 125 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 119 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 14 is present in all training examples.
+  warnings.warn(
+B Patna era transfer {'train_old→test_old': 0.4742, 'train_old→test_new': 0.4832, 'train_new→test_old': 0.2165, 'train_new→test_new': 0.5638}
+C probes {'court_from_masked_text (courts with ≥50 docs)': {'n_train': 1984, 'n_test': 535, 'accuracy': 0.9925, 'balanced_accuracy': 0.9915, 'majority': 0.5271}, 'era_from_masked_text (all courts)': {'n_train': 2086, 'n_test': 565, 'accuracy': 0.9204, 'balanced_accuracy': 0.9206, 'majority': 0.5044}, 'era_from_masked_text (Patna only)': {'n_train': 1031, 'n_test': 282, 'accuracy': 0.9291, 'balanced_accuracy': 0.918, 'majority': 0.6454}}
+wrote results/v2/court_confound.json

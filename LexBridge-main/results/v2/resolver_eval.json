@@ -1,0 +1,147 @@
+{
+  "leakage_controls": [
+    "document-level split (70/10/20 by md5 of doc id); duplicate texts removed before splitting",
+    "P(act | number) priors and TF-IDF vocabulary fitted on train documents only (leave-one-out on train rows)",
+    "gold = act the judge wrote; the system sees the text with that act name deleted (hard: all act names deleted)"
+  ],
+  "one": {
+    "n_train": 8010,
+    "n_dev": 1164,
+    "n_test": 2174,
+    "chosen_C": 2.0,
+    "dev_acc": 0.9810996563573883,
+    "systems": {
+      "date_only": {
+        "n": 2174,
+        "accuracy": 0.7489,
+        "macro_f1": 0.3346,
+        "acc_collision_numbers": 0.9018,
+        "n_collision": 1304,
+        "acc_new_codes": 0.7861,
+        "n_new": 921,
+        "unresolved_rate": 0.0
+      },
+      "rules_lexbridge_v1": {
+        "n": 2174,
+        "accuracy": 0.8703,
+        "macro_f1": 0.7548,
+        "acc_collision_numbers": 0.8681,
+        "n_collision": 1304,
+        "acc_new_codes": 0.8762,
+        "n_new": 921,
+        "unresolved_rate": 0.0005
+      },
+      "ml_resolver_v2": {
+        "n": 2174,
+        "accuracy": 0.9798,
+        "macro_f1": 0.8787,
+        "acc_collision_numbers": 0.977,
+        "n_collision": 1304,
+        "acc_new_codes": 0.9815,
+        "n_new": 921,
+        "unresolved_rate": 0.0
+      },
+      "phi3_zero_shot (subset)": {
+        "n": 150,
+        "accuracy": 0.4867,
+        "macro_f1": 0.3698,
+        "acc_collision_numbers": 0.567,
+        "n_collision": 97,
+        "acc_new_codes": 0.6119,
+        "n_new": 67,
+        "unresolved_rate": 0.0,
+        "seconds_per_call": 1.86
+      },
+      "ml_resolver_v2 (same subset)": {
+        "n": 150,
+        "accuracy": 0.9867,
+        "macro_f1": 0.9791,
+        "acc_collision_numbers": 0.9897,
+        "n_collision": 97,
+        "acc_new_codes": 0.9851,
+        "n_new": 67,
+        "unresolved_rate": 0.0
+      },
+      "rules_lexbridge_v1 (same subset)": {
+        "n": 150,
+        "accuracy": 0.8467,
+        "macro_f1": 0.815,
+        "acc_collision_numbers": 0.8454,
+        "n_collision": 97,
+        "acc_new_codes": 0.806,
+        "n_new": 67,
+        "unresolved_rate": 0.0
+      }
+    }
+  },
+  "hard": {
+    "n_train": 8010,
+    "n_dev": 1164,
+    "n_test": 2174,
+    "chosen_C": 8.0,
+    "dev_acc": 0.9819587628865979,
+    "systems": {
+      "date_only": {
+        "n": 2174,
+        "accuracy": 0.7489,
+        "macro_f1": 0.3346,
+        "acc_collision_numbers": 0.9018,
+        "n_collision": 1304,
+        "acc_new_codes": 0.7861,
+        "n_new": 921,
+        "unresolved_rate": 0.0
+      },
+      "rules_lexbridge_v1": {
+        "n": 2174,
+        "accuracy": 0.8707,
+        "macro_f1": 0.7561,
+        "acc_collision_numbers": 0.8666,
+        "n_collision": 1304,
+        "acc_new_codes": 0.8762,
+        "n_new": 921,
+        "unresolved_rate": 0.0014
+      },
+      "ml_resolver_v2": {
+        "n": 2174,
+        "accuracy": 0.9816,
+        "macro_f1": 0.8801,
+        "acc_collision_numbers": 0.9801,
+        "n_collision": 1304,
+        "acc_new_codes": 0.9859,
+        "n_new": 921,
+        "unresolved_rate": 0.0
+      },
+      "phi3_zero_shot (subset)": {
+        "n": 150,
+        "accuracy": 0.5067,
+        "macro_f1": 0.3868,
+        "acc_collision_numbers": 0.6082,
+        "n_collision": 97,
+        "acc_new_codes": 0.6716,
+        "n_new": 67,
+        "unresolved_rate": 0.0,
+        "seconds_per_call": 0.49
+      },
+      "ml_resolver_v2 (same subset)": {
+        "n": 150,
+        "accuracy": 0.9867,
+        "macro_f1": 0.9791,
+        "acc_collision_numbers": 0.9897,
+        "n_collision": 97,
+        "acc_new_codes": 0.9851,
+        "n_new": 67,
+        "unresolved_rate": 0.0
+      },
+      "rules_lexbridge_v1 (same subset)": {
+        "n": 150,
+        "accuracy": 0.84,
+        "macro_f1": 0.8129,
+        "acc_collision_numbers": 0.8351,
+        "n_collision": 97,
+        "acc_new_codes": 0.806,
+        "n_new": 67,
+        "unresolved_rate": 0.0067
+      }
+    }
+  }
+}

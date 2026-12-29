@@ -1,0 +1,81 @@
+old_code,old_section,new_code,new_section,title,change_type,notes,verified
+IPC,302,BNS,103(1),Punishment for murder,identical,Murder retains death or life imprisonment; Section 103(2) adds mob lynching.,false
+IPC,300,BNS,101,Murder defined,identical,Culpable homicide amounting to murder definitions and exceptions retained.,false
+IPC,299,BNS,100,Culpable homicide,identical,Definition of culpable homicide verbatim retained.,false
+IPC,304,BNS,105,Punishment for culpable homicide not amounting to murder,identical,Part I and Part II retained.,false
+IPC,304A,BNS,106,Causing death by negligence,reworded,106(1) rash/negligent act (5 yrs); 106(2) hit-and-run failure to report (10 yrs).,false
+IPC,304B,BNS,80,Dowry death,identical,Presumption and 7-year minimum up to life imprisonment retained.,false
+IPC,306,BNS,108,Abetment of suicide,identical,Retains up to 10 years imprisonment and fine.,false
+IPC,307,BNS,109,Attempt to murder,identical,Ingredients and punishments retained.,false
+IPC,308,BNS,110,Attempt to commit culpable homicide,identical,Retained.,false
+IPC,319,BNS,114,Hurt defined,identical,"Bodily pain, disease or infirmity retained.",false
+IPC,320,BNS,116,Grievous hurt defined,identical,Eight clauses of grievous hurt retained.,false
+IPC,323,BNS,115(2),Punishment for voluntarily causing hurt,identical,One year or fine or both retained.,false
+IPC,325,BNS,117(2),Punishment for voluntarily causing grievous hurt,identical,Up to 7 years and fine retained.,false
+IPC,326,BNS,118(1),Voluntarily causing grievous hurt by dangerous weapons,identical,Life or up to 10 years retained.,false
+IPC,326A,BNS,124(1),Voluntarily causing grievous hurt by use of acid,identical,Acid attack minimum 10 years retained.,false
+IPC,339,BNS,126,Wrongful restraint,identical,Definition and exception retained.,false
+IPC,340,BNS,127,Wrongful confinement,identical,Total restraint definition retained.,false
+IPC,351,BNS,130,Assault,identical,Gesture/preparation causing apprehension retained.,false
+IPC,354,BNS,74,Assault or criminal force to woman with intent to outrage modesty,identical,Minimum 1 year up to 5 years retained.,false
+IPC,354A,BNS,75,Sexual harassment,identical,Retained with sub-clauses.,false
+IPC,354D,BNS,78,Stalking,identical,Retained.,false
+IPC,359,BNS,137(1),Kidnapping,identical,From India and from lawful guardianship.,false
+IPC,362,BNS,137(2),Abduction,identical,Force or deceitful means retained.,false
+IPC,363,BNS,137(2),Punishment for kidnapping,identical,Up to 7 years and fine.,false
+IPC,364A,BNS,140(1),Kidnapping for ransom,identical,Death or life imprisonment retained.,false
+IPC,368,BNS,142,Wrongfully concealing kidnapped person,reworded,Punished as if kidnapped/abducted.,false
+IPC,375,BNS,63,Rape defined,reworded,Consent and age limits retained; marital exemption in Exception 2 retained.,false
+IPC,376,BNS,64,Punishment for rape,identical,Minimum 10 years up to life.,false
+IPC,376D,BNS,70(1),Gang rape,identical,Minimum 20 years up to life.,false
+IPC,377,,,Unnatural offences,omitted,Omitted in BNS; consensual sodomy already decriminalised in Navtej Johar.,false
+IPC,378,BNS,303(1),Theft defined,identical,Five explanations and dishonest moving retained.,false
+IPC,379,BNS,303(2),Punishment for theft,punishment_changed,"Up to 3 years or fine; community service added for petty theft < ₹5,000.",false
+IPC,379B,BNS,304(2),Snatching,reworded,Explicitly codified in BNS with up to 3 years and fine.,false
+IPC,383,BNS,308(1),Extortion defined,identical,Fear of injury and delivery of property retained.,false
+IPC,384,BNS,308(2),Punishment for extortion,identical,Up to 3 years or fine or both.,false
+IPC,390,BNS,309,Robbery,identical,When theft or extortion is robbery.,false
+IPC,391,BNS,310,Dacoity,identical,Five or more persons conjointly.,false
+IPC,392,BNS,309(4),Punishment for robbery,identical,Rigorous up to 10 years.,false
+IPC,395,BNS,310(2),Punishment for dacoity,identical,Life or rigorous up to 10 years.,false
+IPC,403,BNS,314,Dishonest misappropriation of property,identical,Up to 2 years or fine.,false
+IPC,405,BNS,316(1),Criminal breach of trust defined,identical,Entrustment and dishonest conversion.,false
+IPC,406,BNS,316(2),Punishment for criminal breach of trust,punishment_changed,Imprisonment increased up to 5 years.,false
+IPC,409,BNS,316(5),Criminal breach of trust by public servant or banker,identical,Life or up to 10 years.,false
+IPC,415,BNS,318(1),Cheating defined,identical,Deceiving person and inducing delivery.,false
+IPC,420,BNS,318(4),Cheating and dishonestly inducing delivery of property,identical,Up to 7 years and fine retained.,false
+IPC,425,BNS,324(1),Mischief defined,identical,Destruction or diminution in value.,false
+IPC,441,BNS,329(1),Criminal trespass,identical,Entry with intent to commit offence.,false
+IPC,442,BNS,329(2),House-trespass,merged,Entry into human dwelling/place of worship.,false
+IPC,447,BNS,329(3),Punishment for criminal trespass,identical,Up to 3 months or fine.,false
+IPC,448,BNS,329(4),Punishment for house-trespass,punishment_changed,Consolidated in BNS 329.,false
+IPC,443,BNS,330(1),Lurking house-trespass,merged,Taking precautions to conceal trespass.,false
+IPC,445,BNS,330(2),Housebreaking,merged,Six ways of housebreaking retained.,false
+IPC,444,BNS,330(3),Lurking house-trespass by night,merged,Consolidated by night in 330(3).,false
+IPC,453,BNS,331(1),Punishment for lurking house-trespass,merged,Consolidated in BNS 331.,false
+IPC,459,BNS,331(7),Grievous hurt whilst committing lurking house-trespass,identical,Life or up to 10 years.,false
+IPC,460,BNS,331(8),Joint liability where death caused in housebreaking,identical,Life or up to 10 years.,false
+IPC,498A,BNS,85,Husband or relative of husband subjecting woman to cruelty,split,Cruelty punishment in 85; cruelty definition moved to 86.,false
+IPC,499,BNS,356(1),Defamation defined,reworded,Exceptions retained; community service added for simple defamation.,false
+IPC,500,BNS,356(2),Punishment for defamation,reworded,Simple imprisonment up to 2 years or fine or community service.,false
+IPC,503,BNS,351(1),Criminal intimidation,identical,Threat of injury to person/reputation.,false
+IPC,506,BNS,351(2),Punishment for criminal intimidation,identical,"Up to 2 years, or 7 years if threat of death.",false
+IPC,509,BNS,79,"Word, gesture or act intended to insult modesty of a woman",identical,Simple imprisonment up to 3 years and fine.,false
+IPC,153A,BNS,196,Promoting enmity between different groups,identical,"Religion, race, place of birth, residence.",false
+IPC,295A,BNS,299,Deliberate and malicious acts intended to outrage religious feelings,identical,Up to 3 years or fine or both.,false
+IPC,298,BNS,302,Uttering words with deliberate intent to wound religious feelings,identical,CRITICAL COLLISION: IPC 298 is BNS 302.,false
+IPC,124A,BNS,152,"Acts endangering sovereignty, unity and integrity of India",ingredients_changed,Old sedition replaced by acts endangering sovereignty.,false
+IPC,141,BNS,189(1),Unlawful assembly defined,identical,Five or more persons with common object.,false
+IPC,146,BNS,191(1),Rioting defined,identical,Force or violence by unlawful assembly.,false
+IPC,147,BNS,191(2),Punishment for rioting,identical,Up to 2 years or fine or both.,false
+IPC,148,BNS,191(3),Rioting armed with deadly weapon,identical,Up to 3 years or fine or both.,false
+IPC,34,BNS,3(5),Acts done by several persons in furtherance of common intention,identical,Common intention principle verbatim in BNS 3(5).,false
+IPC,120B,BNS,61(2),Punishment of criminal conspiracy,identical,Agreement to commit illegal act.,false
+CrPC,437,BNSS,480,When bail may be taken in case of non-bailable offence,identical,Bail conditions and non-bailable offence restrictions retained.,false
+CrPC,439,BNSS,483,Special powers of High Court or Court of Session regarding bail,identical,Powers of Sessions and High Court to grant or cancel bail retained.,false
+CrPC,167,BNSS,187,Procedure when investigation cannot be completed in 24 hours,reworded,Police custody in parts permitted across 40 or 60 days.,false
+CrPC,482,BNSS,528,Saving of inherent powers of High Court,identical,Inherent power to prevent abuse of process or secure ends of justice.,false
+CrPC,154,BNSS,173,Information in cognizable cases,reworded,Introduces electronic communication and zero-FIR requirements.,false
+CrPC,41A,BNSS,35,Notice of appearance before police officer,identical,Arrest safeguards under Arnesh Kumar codified.,false
+IEA,65B,BSA,63,Admissibility of electronic records,reworded,Certificate requirement updated for digital records and hashes.,false
+IEA,27,BSA,23,How much of information received from accused may be proved,identical,Custodial confession leading to distinct fact discovery retained.,false

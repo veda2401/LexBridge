@@ -1,0 +1,15 @@
+[15:42:50] docs {'train': 2087, 'dev': 291, 'test': 567} eras {'train': {'old': 1060, 'unknown': 1, 'new': 1026}, 'dev': {'old': 145, 'new': 146}, 'test': {'old': 285, 'unknown': 2, 'new': 280}}
+[15:42:50] === stage retrieval
+[15:42:54] retrieval corpus (IPC-era) 1099 queries (BNS-era test) 226
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5104.73it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4294.15it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[15:45:09] retrieval {"number_match (naive: same section numbers, act ignored)": {"P@5": 0.2, "nDCG@5": 0.2052, "collision@5": 0.1619}, "bm25_raw_text": {"P@5": 0.2009, "nDCG@5": 0.2015, "collision@5": 0.0}, "bm25_masked": {"P@5": 0.1956, "nDCG@5": 0.1975, "collision@5": 0.0}, "dense_minilm": {"P@5": 0.123, "nDCG@5": 0.1233, "collision@5": 0.0}, "dense_ft_crosscode": {"P@5": 0.177, "nDCG@5": 0.1863, "collision@5": 0.0018}, "v2_facts_only: predicted offence filter + dense_ft": {"P@5": 0.2903, "nDCG@5": 0.2984, "collision@5": 0.0027}, "v2_with_citations: resolved+mapped ids + dense_ft": {"P@5": 0.9239, "nDCG@5": 1.0, "collision@5": 0.0}}
+[15:45:09] all done

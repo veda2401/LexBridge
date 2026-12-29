@@ -1,0 +1,373 @@
+[
+  {
+    "input": "The accused was charged u/s 302 r/w 34 for stabbing the deceased to death.",
+    "sections": [
+      {
+        "section": "302",
+        "code": "IPC",
+        "confidence": 0.997,
+        "method": "ml_resolver",
+        "raw": "u/s 302 r/w 34",
+        "ambiguous": false,
+        "alternative": null,
+        "title": "Punishment for murder",
+        "exists_in_act": true,
+        "mapping": {
+          "section": "IPC_302",
+          "rows": [
+            {
+              "old": "IPC_302",
+              "new": "BNS_103",
+              "change_type": "identical",
+              "title": "Punishment for murder",
+              "mapping_check": "consistent"
+            }
+          ],
+          "found": true
+        }
+      },
+      {
+        "section": "34",
+        "code": "IPC",
+        "confidence": 0.996,
+        "method": "ml_resolver",
+        "raw": "u/s 302 r/w 34",
+        "ambiguous": false,
+        "alternative": null,
+        "title": "Acts done by several persons in furtherance of common intention",
+        "exists_in_act": true,
+        "mapping": {
+          "section": "IPC_34",
+          "rows": [
+            {
+              "old": "IPC_34",
+              "new": "BNS_3(5)",
+              "change_type": "identical",
+              "title": "Acts done by several persons in furtherance of common intention",
+              "mapping_check": "consistent"
+            }
+          ],
+          "found": true
+        }
+      }
+    ],
+    "governing_law": {
+      "substantive": "IPC",
+      "procedure": "unknown",
+      "rule": "offence before 2024-07-01 \u2192 IPC; on/after \u2192 BNS"
+    },
+    "precedents": [],
+    "explanation": "1. Under the Indian Penal Code (IPC), Section 302, which pertains to punishment for murder, is now identified as BNS_103, indicating a direct correlation between the old and new section numbers.\n2. Section 34 of the IPC, which addresses acts done by several persons with a common intention, is now recognized as BNS_3(5), maintaining the same relationship between the old and new section numbers.\n3. The IPC sections 302 and 34 have been reclassified under the Bharatnatyam Notation System (BNS) as BNS_103 and BNS_3(5), respectively, with both old and new section numbers directly corresponding",
+    "explanation_check": {
+      "numbers_not_in_structured_output": [],
+      "ok": true
+    }
+  },
+  {
+    "input": "FIR registered under Sections 103 and 3(5) for murder committed in furtherance of common intention.",
+    "sections": [
+      {
+        "section": "103",
+        "code": "BNS",
+        "confidence": 0.986,
+        "method": "ml_resolver",
+        "raw": "Sections 103 and 3(5)",
+        "ambiguous": false,
+        "alternative": null,
+        "title": "Punishment for murder",
+        "exists_in_act": true,
+        "mapping": {
+          "section": "BNS_103",
+          "rows": [
+            {
+              "old": "IPC_302",
+              "new": "BNS_103",
+              "change_type": "identical",
+              "title": "Punishment for murder",
+              "mapping_check": "consistent"
+            }
+          ],
+          "found": true
+        }
+      },
+      {
+        "section": "3",
+        "code": "BNS",
+        "confidence": 0.989,
+        "method": "ml_resolver",
+        "raw": "Sections 103 and 3(5)",
+        "ambiguous": false,
+        "alternative": null,
+        "title": "General explanations",
+        "exists_in_act": true,
+        "mapping": {
+          "section": "BNS_3",
+          "rows": [
+            {
+              "old": "IPC_6",
+              "new": "BNS_3",
+              "change_type": "unknown",
+              "title": "Definitions in the Code to be understood subject to exceptions",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_34",
+              "new": "BNS_3(5)",
+              "change_type": "identical",
+              "title": "Acts done by several persons in furtherance of common intention",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_35",
+              "new": "BNS_3(6)",
+              "change_type": "unknown",
+              "title": "When such an act is criminal by reason of its being done with a criminal knowledge or intention",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_36",
+              "new": "BNS_3(7)",
+              "change_type": "unknown",
+              "title": "Effect caused partly by act and partly by omission",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_37",
+              "new": "BNS_3(8)",
+              "change_type": "unknown",
+              "title": "Cooperation by doing one of several acts constituting an offence",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_38",
+              "new": "BNS_3(9)",
+              "change_type": "unknown",
+              "title": "Persons concerned in criminal act may be guilty of different offences",
+              "mapping_check": "consistent"
+            }
+          ],
+          "found": true
+        }
+      }
+    ],
+    "governing_law": {
+      "substantive": "BNS",
+      "procedure": "unknown",
+      "rule": "offence before 2024-07-01 \u2192 IPC; on/after \u2192 BNS"
+    },
+    "precedents": [],
+    "explanation": "1. Under the BNS law, Section 103, which corresponds to IPC Section 302, pertains to punishment for murder, and both sections are identical.\n2. Section 3 of BNS, which is not explicitly defined, corresponds to IPC Sections 6, 34, and 35, with Section 34 of BNS matching IPC Section 34, both sections being identical.\n3. Sections 36 to 38 of BNS, which are not defined, correspond to IPC Sections 36 to 38, with unknown equivalents.",
+    "explanation_check": {
+      "numbers_not_in_structured_output": [],
+      "ok": true
+    }
+  },
+  {
+    "input": "Petitioner seeks bail; charged u/s 420, 467 and 471 for forging documents to cheat the bank.",
+    "sections": [
+      {
+        "section": "420",
+        "code": "IPC",
+        "confidence": 1.0,
+        "method": "ml_resolver",
+        "raw": "u/s 420, 467 and 471",
+        "ambiguous": false,
+        "alternative": null,
+        "title": "Cheating and dishonestly inducing delivery of property",
+        "exists_in_act": true,
+        "mapping": {
+          "section": "IPC_420",
+          "rows": [
+            {
+              "old": "IPC_420",
+              "new": "BNS_318(4)",
+              "change_type": "identical",
+              "title": "Cheating and dishonestly inducing delivery of property",
+              "mapping_check": "consistent"
+            }
+          ],
+          "found": true
+        }
+      },
+      {
+        "section": "467",
+        "code": "IPC",
+        "confidence": 0.999,
+        "method": "ml_resolver",
+        "raw": "u/s 420, 467 and 471",
+        "ambiguous": false,
+        "alternative": null,
+        "title": "Forgery of valuable security, will, etc",
+        "exists_in_act": true,
+        "mapping": {
+          "section": "IPC_467",
+          "rows": [
+            {
+              "old": "IPC_467",
+              "new": "BNS_338",
+              "change_type": "unknown",
+              "title": "Forgery of valuable security, will, etc.",
+              "mapping_check": "consistent"
+            }
+          ],
+          "found": true
+        }
+      },
+      {
+        "section": "471",
+        "code": "IPC",
+        "confidence": 1.0,
+        "method": "ml_resolver",
+        "raw": "u/s 420, 467 and 471",
+        "ambiguous": false,
+        "alternative": null,
+        "title": "Using as genuine a forged document or electronic record",
+        "exists_in_act": true,
+        "mapping": {
+          "section": "IPC_471",
+          "rows": [
+            {
+              "old": "IPC_471",
+              "new": "BNS_340",
+              "change_type": "unknown",
+              "title": "Using as genuine a forged document",
+              "mapping_check": "consistent"
+            }
+          ],
+          "found": true
+        }
+      }
+    ],
+    "governing_law": {
+      "substantive": "IPC",
+      "procedure": "BNSS",
+      "rule": "offence before 2024-07-01 \u2192 IPC; on/after \u2192 BNS"
+    },
+    "precedents": [],
+    "explanation": "1. Under the IPC, Section 420, which deals with cheating and dishonestly inducing delivery of property, is now codified as Section 318(4) in the BNS, with identical provisions.\n2. Section 467 of the IPC, concerning forgery of valuable security, will, etc., corresponds to Section 338 in the BNS, although the specific provisions are not detailed here.\n3. Section 471 of the IPC, which addresses using a forged document or electronic record as genuine, is now Section 340 in the BNS, with the exact provisions not provided in this context.",
+    "explanation_check": {
+      "numbers_not_in_structured_output": [],
+      "ok": true
+    }
+  },
+  {
+    "input": "The accused induced the complainant to transfer money by promising a job and never returned it.",
+    "sections": [
+      {
+        "section": "318",
+        "code": "BNS",
+        "confidence": null,
+        "method": "statute_identification",
+        "raw": "",
+        "canonical_offence": "IPC_415",
+        "title": "Cheating",
+        "exists_in_act": true,
+        "mapping": {
+          "section": "BNS_318",
+          "rows": [
+            {
+              "old": "IPC_415",
+              "new": "BNS_318",
+              "change_type": "identical",
+              "title": "Cheating",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_417",
+              "new": "BNS_318(2)",
+              "change_type": "unknown",
+              "title": "Punishment for cheating",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_418",
+              "new": "BNS_318(3)",
+              "change_type": "unknown",
+              "title": "Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_420",
+              "new": "BNS_318(4)",
+              "change_type": "identical",
+              "title": "Cheating and dishonestly inducing delivery of property",
+              "mapping_check": "consistent"
+            }
+          ],
+          "found": true
+        }
+      },
+      {
+        "section": "316",
+        "code": "BNS",
+        "confidence": null,
+        "method": "statute_identification",
+        "raw": "",
+        "canonical_offence": "IPC_409",
+        "title": "Criminal breach of trust",
+        "exists_in_act": true,
+        "mapping": {
+          "section": "BNS_316",
+          "rows": [
+            {
+              "old": "IPC_403",
+              "new": "BNS_316",
+              "change_type": "unknown",
+              "title": "Dishonest misappropriation of property",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_405",
+              "new": "BNS_316",
+              "change_type": "identical",
+              "title": "Criminal breach of trust",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_406",
+              "new": "BNS_316(2)",
+              "change_type": "punishment_changed",
+              "title": "Punishment for criminal breach of trust",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_407",
+              "new": "BNS_316(3)",
+              "change_type": "unknown",
+              "title": "Criminal breach of trust by carrier, etc.",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_408",
+              "new": "BNS_316(4)",
+              "change_type": "unknown",
+              "title": "Criminal breach of trust by clerk or servant",
+              "mapping_check": "consistent"
+            },
+            {
+              "old": "IPC_409",
+              "new": "BNS_316(5)",
+              "change_type": "identical",
+              "title": "Criminal breach of trust by public servant, or by banker, merchant or agent",
+              "mapping_check": "consistent"
+            }
+          ],
+          "found": true
+        }
+      }
+    ],
+    "governing_law": {
+      "substantive": "BNS",
+      "procedure": "unknown",
+      "rule": "offence before 2024-07-01 \u2192 IPC; on/after \u2192 BNS"
+    },
+    "precedents": [],
+    "explanation": "1. Under the BNS, the sections BNS 318 and IPC 415 correspond identically, while BNS 318 and IPC 417 correspond to BNS 318(2), and BNS 318 and IPC 420 correspond identically to BNS 318(4).\n2. In the BNS, section BNS 316 corresponds to IPC 405 identically, while section BNS 316(2) corresponds to IPC 406 with a punishment change, and section BNS 316(5) corresponds identically to IPC 409.\n3. Sections BNS 3",
+    "explanation_check": {
+      "numbers_not_in_structured_output": [
+        "3"
+      ],
+      "ok": false
+    }
+  }
+]

@@ -1,0 +1,432 @@
+{
+  "judgments": 2945,
+  "by_era": {
+    "old": 1490,
+    "unknown": 3,
+    "new": 1452
+  },
+  "section_mentions": 24645,
+  "mentions_with_explicit_act": 17561,
+  "mentions_without_act_pct": 28.74,
+  "unlabelled_mentions_whose_number_exists_in_both_IPC_and_BNS_pct": 80.05,
+  "section_numbers_in_both_IPC_and_BNS": 353,
+  "of_which_mean_a_different_offence": 346,
+  "docs_with_any_unlabelled_mention_pct": 56.54,
+  "top_IPC_sections": [
+    [
+      "34",
+      923
+    ],
+    [
+      "323",
+      451
+    ],
+    [
+      "302",
+      399
+    ],
+    [
+      "506",
+      392
+    ],
+    [
+      "307",
+      363
+    ],
+    [
+      "420",
+      309
+    ],
+    [
+      "376",
+      262
+    ],
+    [
+      "504",
+      222
+    ],
+    [
+      "341",
+      220
+    ],
+    [
+      "498A",
+      209
+    ]
+  ],
+  "top_BNS_sections": [
+    [
+      "3",
+      663
+    ],
+    [
+      "351",
+      382
+    ],
+    [
+      "115",
+      347
+    ],
+    [
+      "126",
+      313
+    ],
+    [
+      "109",
+      311
+    ],
+    [
+      "352",
+      244
+    ],
+    [
+      "103",
+      178
+    ],
+    [
+      "303",
+      172
+    ],
+    [
+      "118",
+      158
+    ],
+    [
+      "191",
+      157
+    ]
+  ],
+  "citation_shift_by_month": {
+    "2023-01": {
+      "IPC": 531,
+      "BNS": 0,
+      "CrPC": 98,
+      "BNSS": 0
+    },
+    "2023-02": {
+      "IPC": 315,
+      "BNS": 0,
+      "CrPC": 54,
+      "BNSS": 0
+    },
+    "2023-03": {
+      "IPC": 228,
+      "BNS": 0,
+      "CrPC": 39,
+      "BNSS": 0
+    },
+    "2023-04": {
+      "IPC": 316,
+      "BNS": 0,
+      "CrPC": 64,
+      "BNSS": 0
+    },
+    "2023-05": {
+      "IPC": 257,
+      "BNS": 0,
+      "CrPC": 54,
+      "BNSS": 0
+    },
+    "2023-06": {
+      "IPC": 289,
+      "BNS": 0,
+      "CrPC": 88,
+      "BNSS": 0
+    },
+    "2023-07": {
+      "IPC": 392,
+      "BNS": 0,
+      "CrPC": 114,
+      "BNSS": 0
+    },
+    "2023-08": {
+      "IPC": 449,
+      "BNS": 0,
+      "CrPC": 116,
+      "BNSS": 0
+    },
+    "2023-09": {
+      "IPC": 255,
+      "BNS": 0,
+      "CrPC": 65,
+      "BNSS": 0
+    },
+    "2023-10": {
+      "IPC": 394,
+      "BNS": 0,
+      "CrPC": 81,
+      "BNSS": 0
+    },
+    "2023-11": {
+      "IPC": 216,
+      "BNS": 0,
+      "CrPC": 63,
+      "BNSS": 0
+    },
+    "2023-12": {
+      "IPC": 331,
+      "BNS": 0,
+      "CrPC": 50,
+      "BNSS": 0
+    },
+    "2024-08": {
+      "IPC": 0,
+      "BNS": 12,
+      "CrPC": 1,
+      "BNSS": 1
+    },
+    "2024-09": {
+      "IPC": 0,
+      "BNS": 7,
+      "CrPC": 0,
+      "BNSS": 1
+    },
+    "2024-10": {
+      "IPC": 3,
+      "BNS": 28,
+      "CrPC": 0,
+      "BNSS": 11
+    },
+    "2024-11": {
+      "IPC": 7,
+      "BNS": 57,
+      "CrPC": 0,
+      "BNSS": 17
+    },
+    "2024-12": {
+      "IPC": 10,
+      "BNS": 20,
+      "CrPC": 1,
+      "BNSS": 7
+    },
+    "2025-01": {
+      "IPC": 4,
+      "BNS": 71,
+      "CrPC": 3,
+      "BNSS": 50
+    },
+    "2025-02": {
+      "IPC": 7,
+      "BNS": 84,
+      "CrPC": 13,
+      "BNSS": 41
+    },
+    "2025-03": {
+      "IPC": 9,
+      "BNS": 66,
+      "CrPC": 14,
+      "BNSS": 39
+    },
+    "2025-04": {
+      "IPC": 34,
+      "BNS": 120,
+      "CrPC": 28,
+      "BNSS": 59
+    },
+    "2025-05": {
+      "IPC": 23,
+      "BNS": 101,
+      "CrPC": 14,
+      "BNSS": 35
+    },
+    "2025-06": {
+      "IPC": 10,
+      "BNS": 91,
+      "CrPC": 16,
+      "BNSS": 45
+    },
+    "2025-07": {
+      "IPC": 11,
+      "BNS": 72,
+      "CrPC": 6,
+      "BNSS": 57
+    },
+    "2025-08": {
+      "IPC": 4,
+      "BNS": 85,
+      "CrPC": 7,
+      "BNSS": 44
+    },
+    "2025-09": {
+      "IPC": 41,
+      "BNS": 640,
+      "CrPC": 25,
+      "BNSS": 138
+    },
+    "2025-10": {
+      "IPC": 84,
+      "BNS": 599,
+      "CrPC": 54,
+      "BNSS": 178
+    },
+    "2025-11": {
+      "IPC": 247,
+      "BNS": 1799,
+      "CrPC": 123,
+      "BNSS": 353
+    },
+    "2025-12": {
+      "IPC": 177,
+      "BNS": 1516,
+      "CrPC": 71,
+      "BNSS": 377
+    }
+  },
+  "topics": {
+    "n_docs": 2942,
+    "topics": [
+      {
+        "topic": 0,
+        "top_terms": [
+          "informant",
+          "patna",
+          "singh",
+          "allegation",
+          "named",
+          "yadav",
+          "injury",
+          "persons",
+          "village",
+          "prabhat"
+        ],
+        "share": {
+          "old": 0.1899,
+          "new": 0.281
+        }
+      },
+      {
+        "topic": 1,
+        "top_terms": [
+          "applicant",
+          "trial",
+          "madhya",
+          "shri",
+          "pradesh",
+          "station",
+          "prosecutrix",
+          "chhattisgarh",
+          "shall",
+          "time"
+        ],
+        "share": {
+          "old": 0.298,
+          "new": 0.0138
+        }
+      },
+      {
+        "topic": 2,
+        "top_terms": [
+          "petitioners",
+          "anticipatory",
+          "arrest",
+          "village",
+          "singh",
+          "devi",
+          "apprehend",
+          "resident",
+          "surrender",
+          "shall"
+        ],
+        "share": {
+          "old": 0.1215,
+          "new": 0.1784
+        }
+      },
+      {
+        "topic": 3,
+        "top_terms": [
+          "petition",
+          "hyderabad",
+          "telangana",
+          "respondent",
+          "prosecutor",
+          "public",
+          "proceedings",
+          "officer",
+          "station",
+          "grounds"
+        ],
+        "share": {
+          "old": 0.0953,
+          "new": 0.1123
+        }
+      },
+      {
+        "topic": 4,
+        "top_terms": [
+          "appellant",
+          "appeal",
+          "appellants",
+          "scheduled",
+          "special",
+          "respondent",
+          "deceased",
+          "judge",
+          "sessions",
+          "judgment"
+        ],
+        "share": {
+          "old": 0.1242,
+          "new": 0.0413
+        }
+      },
+      {
+        "topic": 5,
+        "top_terms": [
+          "ablapl",
+          "orissa",
+          "shall",
+          "page",
+          "cuttack",
+          "signed",
+          "seisin",
+          "narasingh",
+          "odisha",
+          "blapl"
+        ],
+        "share": {
+          "old": 0.0369,
+          "new": 0.0999
+        }
+      },
+      {
+        "topic": 6,
+        "top_terms": [
+          "patna",
+          "liquor",
+          "excise",
+          "recovered",
+          "possession",
+          "antecedent",
+          "recovery",
+          "prakash",
+          "rudra",
+          "bonds"
+        ],
+        "share": {
+          "old": 0.0893,
+          "new": 0.2052
+        }
+      },
+      {
+        "topic": 7,
+        "top_terms": [
+          "assam",
+          "page",
+          "shall",
+          "diary",
+          "arunachal",
+          "victim",
+          "nagaland",
+          "gauhati",
+          "mizoram",
+          "comparing"
+        ],
+        "share": {
+          "old": 0.045,
+          "new": 0.0682
+        }
+      }
+    ]
+  }
+}

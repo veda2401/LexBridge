@@ -1,0 +1,715 @@
+{
+  "systems": {
+    "phi3_zero_shot": {
+      "messages": 150,
+      "gold_refs": 272,
+      "detection_recall": 0.5221,
+      "act_accuracy": 0.2904,
+      "mapping_accuracy": 0.0415,
+      "n_mapping_refs": 193,
+      "hallucinated_or_invalid_rate": 0.375,
+      "seconds_per_message": 0.0,
+      "old_era": {
+        "messages": 74,
+        "gold_refs": 134,
+        "detection_recall": 0.5597,
+        "act_accuracy": 0.5299,
+        "mapping_accuracy": 0.0673,
+        "n_mapping_refs": 104,
+        "hallucinated_or_invalid_rate": 0.3496
+      },
+      "new_era": {
+        "messages": 75,
+        "gold_refs": 136,
+        "detection_recall": 0.4926,
+        "act_accuracy": 0.0588,
+        "mapping_accuracy": 0.0112,
+        "n_mapping_refs": 89,
+        "hallucinated_or_invalid_rate": 0.4017
+      }
+    },
+    "phi3_+_mapping_table_RAG (reviewer baseline)": {
+      "messages": 150,
+      "gold_refs": 272,
+      "detection_recall": 0.7794,
+      "act_accuracy": 0.3162,
+      "mapping_accuracy": 0.4197,
+      "n_mapping_refs": 193,
+      "hallucinated_or_invalid_rate": 0.0815,
+      "seconds_per_message": 7.513,
+      "old_era": {
+        "messages": 74,
+        "gold_refs": 134,
+        "detection_recall": 0.8582,
+        "act_accuracy": 0.5896,
+        "mapping_accuracy": 0.7212,
+        "n_mapping_refs": 104,
+        "hallucinated_or_invalid_rate": 0.0881
+      },
+      "new_era": {
+        "messages": 75,
+        "gold_refs": 136,
+        "detection_recall": 0.7132,
+        "act_accuracy": 0.0515,
+        "mapping_accuracy": 0.0674,
+        "n_mapping_refs": 89,
+        "hallucinated_or_invalid_rate": 0.075
+      }
+    },
+    "rules_lexbridge_v1_+_table": {
+      "messages": 150,
+      "gold_refs": 272,
+      "detection_recall": 0.9632,
+      "act_accuracy": 0.8493,
+      "mapping_accuracy": 0.8705,
+      "n_mapping_refs": 193,
+      "hallucinated_or_invalid_rate": 0.0185,
+      "seconds_per_message": 0.001,
+      "old_era": {
+        "messages": 74,
+        "gold_refs": 134,
+        "detection_recall": 0.9478,
+        "act_accuracy": 0.9104,
+        "mapping_accuracy": 0.9231,
+        "n_mapping_refs": 104,
+        "hallucinated_or_invalid_rate": 0.0
+      },
+      "new_era": {
+        "messages": 75,
+        "gold_refs": 136,
+        "detection_recall": 0.9779,
+        "act_accuracy": 0.8015,
+        "mapping_accuracy": 0.809,
+        "n_mapping_refs": 89,
+        "hallucinated_or_invalid_rate": 0.0216
+      }
+    },
+    "lexbridge_v2": {
+      "messages": 150,
+      "gold_refs": 272,
+      "detection_recall": 0.9632,
+      "act_accuracy": 0.9265,
+      "mapping_accuracy": 0.9326,
+      "n_mapping_refs": 193,
+      "hallucinated_or_invalid_rate": 0.0,
+      "seconds_per_message": 0.003,
+      "old_era": {
+        "messages": 74,
+        "gold_refs": 134,
+        "detection_recall": 0.9478,
+        "act_accuracy": 0.9179,
+        "mapping_accuracy": 0.9231,
+        "n_mapping_refs": 104,
+        "hallucinated_or_invalid_rate": 0.0
+      },
+      "new_era": {
+        "messages": 75,
+        "gold_refs": 136,
+        "detection_recall": 0.9779,
+        "act_accuracy": 0.9338,
+        "mapping_accuracy": 0.9438,
+        "n_mapping_refs": 89,
+        "hallucinated_or_invalid_rate": 0.0
+      }
+    }
+  },
+  "phi3_failed_calls": 7,
+  "examples": [
+    {
+      "message": "e trial court shall remain intact. 9. With the aforesaid modification, the appeal is partly allowed. The appellants are reported to be on bail. Their bail bonds shall continue for further period of six months in view of Section 437-A of the Sd/- (RAM PRASANNA SHARMA) Judge Raju",
+      "date": "2020-01-30",
+      "gold": {
+        "437A": "CrPC"
+      },
+      "phi3_zero_shot": [
+        [
+          "302",
+          "IPC",
+          [
+            "103"
+          ]
+        ]
+      ],
+      "phi3_+_mapping_table_RAG (reviewer baseline)": [
+        [
+          "302",
+          "IPC",
+          [
+            "103"
+          ]
+        ]
+      ],
+      "rules_lexbridge_v1_+_table": [
+        [
+          "437A",
+          "CrPC",
+          []
+        ]
+      ],
+      "lexbridge_v2": [
+        [
+          "437A",
+          "CrPC",
+          []
+        ]
+      ]
+    },
+    {
+      "message": "STAVA ORAL ORDER 2 30-08-2023 1. Heard learned counsel for the petitioner and the learned A.P.P. for the State. 2. The petitioner apprehends his arrest in connection with Arwal P.S. Case No. 180 of 2023 registered under Section 392 of the and later on, section 395 of the was added. 3. Learned counsel appearing on behalf of the petitioner submits that similarly situated co-accused Uttam Kumar has a",
+      "date": "2023-08-30",
+      "gold": {
+        "392": "IPC",
+        "395": "IPC"
+      },
+      "phi3_zero_shot": [
+        [
+          "392",
+          "IPC",
+          [
+            "102"
+          ]
+        ],
+        [
+          "395",
+          "IPC",
+          [
+            "103"
+          ]
+        ]
+      ],
+      "phi3_+_mapping_table_RAG (reviewer baseline)": [
+        [
+          "392",
+          "IPC",
+          [
+            "309"
+          ]
+        ],
+        [
+          "395",
+          "IPC",
+          [
+            "310"
+          ]
+        ]
+      ],
+      "rules_lexbridge_v1_+_table": [
+        [
+          "392",
+          "IPC",
+          [
+            "309"
+          ]
+        ],
+        [
+          "395",
+          "IPC",
+          [
+            "310"
+          ]
+        ]
+      ],
+      "lexbridge_v2": [
+        [
+          "392",
+          "IPC",
+          [
+            "309"
+          ]
+        ],
+        [
+          "395",
+          "IPC",
+          [
+            "310"
+          ]
+        ]
+      ]
+    },
+    {
+      "message": "LDLIFE FOREST ASSAM Advocate for the Petitioner : MR. N UDDIN Advocate for the Respondent : SPL PP WILDLIFE FOREST ASSAM BEFORE HON\u2019BLE MRS. JUSTICE RUMI KUMARI PHUKAN O R D E R 19-02-2020. By filing this petition under Section 439 of the , the two petitioners namely, (1) Sri Dhananjay Kirtoniya & (2) Ismail Hussain have prayed for their release on bail, who are in custody since Page No.# 2/2 30.1",
+      "date": "2020-02-19",
+      "gold": {
+        "439": "CrPC"
+      },
+      "phi3_zero_shot": [
+        [
+          "302",
+          "IPC",
+          [
+            "103"
+          ]
+        ]
+      ],
+      "phi3_+_mapping_table_RAG (reviewer baseline)": [
+        [
+          "439",
+          "CrPC",
+          [
+            "483"
+          ]
+        ],
+        [
+          "439",
+          "IPC",
+          [
+            "328"
+          ]
+        ]
+      ],
+      "rules_lexbridge_v1_+_table": [
+        [
+          "439",
+          "CrPC",
+          [
+            "483"
+          ]
+        ]
+      ],
+      "lexbridge_v2": [
+        [
+          "439",
+          "CrPC",
+          [
+            "483"
+          ]
+        ]
+      ]
+    },
+    {
+      "message": "age could not be performed by the accused appella nt due to the objection raised by his family. The simple inability of the accuse d appellant to marry the victim girl cannot be termed as cheating within the pur view of Section 417 The definition of property according to Black Law\u2019s Dic tionary is everything that has exchangeable value is called property, capable of being owned and possessed, but ",
+      "date": "2015-06-25",
+      "gold": {
+        "417": "IPC"
+      },
+      "phi3_zero_shot": [
+        [
+          "302",
+          "IPC",
+          [
+            "103"
+          ]
+        ]
+      ],
+      "phi3_+_mapping_table_RAG (reviewer baseline)": [
+        [
+          "417",
+          "IPC",
+          [
+            "318"
+          ]
+        ],
+        [
+          "417",
+          "BNSS",
+          []
+        ]
+      ],
+      "rules_lexbridge_v1_+_table": [
+        [
+          "417",
+          "IPC",
+          [
+            "318"
+          ]
+        ]
+      ],
+      "lexbridge_v2": [
+        [
+          "417",
+          "IPC",
+          [
+            "318"
+          ]
+        ]
+      ]
+    },
+    {
+      "message": "439 of Criminal Procedure Code for releasing him on regular bail during trial in connection with Crime No. 63/2019 registered at Police Station- Nagarda, District- Janjgir-Champa, (C.G.) for the offence punishable under Sections 457, 380, 34 of 4. The prosecution story, in brief is that, it has been alleged that the present applicant committed theft of some jewellery, cash and documents from the h",
+      "date": "2020-07-14",
+      "gold": {
+        "457": "IPC",
+        "380": "IPC",
+        "34": "IPC"
+      },
+      "phi3_zero_shot": [
+        [
+          "439",
+          "CrPC",
+          [
+            "439"
+          ]
+        ],
+        [
+          "457",
+          "IPC",
+          [
+            "457"
+          ]
+        ],
+        [
+          "380",
+          "IPC",
+          [
+            "380"
+          ]
+        ],
+        [
+          "34",
+          "IPC",
+          [
+            "34"
+          ]
+        ]
+      ],
+      "phi3_+_mapping_table_RAG (reviewer baseline)": [
+        [
+          "34",
+          "IPC",
+          [
+            "3"
+          ]
+        ],
+        [
+          "380",
+          "IPC",
+          [
+            "305"
+          ]
+        ],
+        [
+          "457",
+          "IPC",
+          [
+            "331"
+          ]
+        ]
+      ],
+      "rules_lexbridge_v1_+_table": [
+        [
+          "457",
+          "IPC",
+          [
+            "331"
+          ]
+        ],
+        [
+          "380",
+          "IPC",
+          [
+            "305"
+          ]
+        ],
+        [
+          "34",
+          "IPC",
+          [
+            "3"
+          ]
+        ]
+      ],
+      "lexbridge_v2": [
+        [
+          "457",
+          "IPC",
+          [
+            "331"
+          ]
+        ],
+        [
+          "380",
+          "IPC",
+          [
+            "305"
+          ]
+        ],
+        [
+          "34",
+          "IPC",
+          [
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "message": "part of respondent Nos. 1 & 2 / police officers in carrying investigation as per law on the First Information Report bearing 2 Crime No. 1462 of 2022 dated 15.12.2022 registered at P.S. Durg Kotwali, District Durg under Section 294, 323, 506 of the against the respondent No.3 / accused which was lodged by the petitioner. 3. Learned counsel for the petitioner submits that the police officers are no",
+      "date": "2023-04-13",
+      "gold": {
+        "294": "IPC",
+        "323": "IPC",
+        "506": "IPC"
+      },
+      "phi3_zero_shot": [
+        [
+          "294",
+          "IPC",
+          [
+            "294"
+          ]
+        ],
+        [
+          "323",
+          "IPC",
+          [
+            "323"
+          ]
+        ],
+        [
+          "506",
+          "IPC",
+          [
+            "506"
+          ]
+        ]
+      ],
+      "phi3_+_mapping_table_RAG (reviewer baseline)": [
+        [
+          "294",
+          "IPC",
+          [
+            "296"
+          ]
+        ],
+        [
+          "323",
+          "IPC",
+          [
+            "115"
+          ]
+        ],
+        [
+          "506",
+          "IPC",
+          [
+            "351"
+          ]
+        ]
+      ],
+      "rules_lexbridge_v1_+_table": [
+        [
+          "294",
+          "IPC",
+          [
+            "296"
+          ]
+        ],
+        [
+          "323",
+          "IPC",
+          [
+            "115"
+          ]
+        ],
+        [
+          "506",
+          "IPC",
+          [
+            "351"
+          ]
+        ]
+      ],
+      "lexbridge_v2": [
+        [
+          "294",
+          "IPC",
+          [
+            "296"
+          ]
+        ],
+        [
+          "323",
+          "IPC",
+          [
+            "115"
+          ]
+        ],
+        [
+          "506",
+          "IPC",
+          [
+            "351"
+          ]
+        ]
+      ]
+    },
+    {
+      "message": "nder Section 439 of filed by the applicant for grant of bail. Applicant has been arrested on 2.2.2023 by police Station, Kotwali Distt. Sheopur in connection with crime No.5/2023 for the offence punishable under Sections 376, 323, 506 of Prosecution case in brief is that on 6.1.2023 at 9 pm prosecutrix aged about 22 years lodged an oral complaint against present applicant alleging that she used to",
+      "date": "2023-04-06",
+      "gold": {
+        "439": "CrPC",
+        "376": "IPC",
+        "323": "IPC",
+        "506": "IPC"
+      },
+      "phi3_zero_shot": [
+        [
+          "376",
+          "IPC",
+          [
+            "376"
+          ]
+        ],
+        [
+          "323",
+          "IPC",
+          [
+            "323"
+          ]
+        ],
+        [
+          "506",
+          "IPC",
+          [
+            "506"
+          ]
+        ]
+      ],
+      "phi3_+_mapping_table_RAG (reviewer baseline)": [
+        [
+          "323",
+          "IPC",
+          [
+            "115"
+          ]
+        ],
+        [
+          "376",
+          "IPC",
+          [
+            "64"
+          ]
+        ],
+        [
+          "439",
+          "IPC",
+          [
+            "328"
+          ]
+        ],
+        [
+          "506",
+          "IPC",
+          [
+            "351"
+          ]
+        ]
+      ],
+      "rules_lexbridge_v1_+_table": [
+        [
+          "439",
+          "CrPC",
+          [
+            "483"
+          ]
+        ],
+        [
+          "376",
+          "IPC",
+          [
+            "64"
+          ]
+        ],
+        [
+          "323",
+          "IPC",
+          [
+            "115"
+          ]
+        ],
+        [
+          "506",
+          "IPC",
+          [
+            "351"
+          ]
+        ]
+      ],
+      "lexbridge_v2": [
+        [
+          "439",
+          "CrPC",
+          [
+            "483"
+          ]
+        ],
+        [
+          "376",
+          "IPC",
+          [
+            "64"
+          ]
+        ],
+        [
+          "323",
+          "IPC",
+          [
+            "115"
+          ]
+        ],
+        [
+          "506",
+          "IPC",
+          [
+            "351"
+          ]
+        ]
+      ]
+    },
+    {
+      "message": "6(D) of the . Report filed on behalf of the State is taken on record. Learned counsel appearing on behalf of the petitioner submits as follows. The petitioner was allegedly subjected to an offence under Section 376(D) of the . Initially the police was reluctant in registering an FIR. However, after some time the FIR was registered. It is alleged that the police took no steps in trying to apprehend",
+      "date": "2023-07-04",
+      "gold": {
+        "376": "IPC"
+      },
+      "phi3_zero_shot": [
+        [
+          "376",
+          "IPC",
+          [
+            "376"
+          ]
+        ],
+        [
+          "302",
+          "IPC",
+          [
+            "103"
+          ]
+        ]
+      ],
+      "phi3_+_mapping_table_RAG (reviewer baseline)": [
+        [
+          "376",
+          "IPC",
+          [
+            "64"
+          ]
+        ],
+        [
+          "376",
+          "IPC",
+          []
+        ]
+      ],
+      "rules_lexbridge_v1_+_table": [
+        [
+          "376",
+          "IPC",
+          [
+            "64"
+          ]
+        ]
+      ],
+      "lexbridge_v2": [
+        [
+          "376",
+          "IPC",
+          [
+            "64"
+          ]
+        ]
+      ]
+    }
+  ]
+}

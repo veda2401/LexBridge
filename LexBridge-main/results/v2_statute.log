@@ -1,0 +1,95 @@
+[14:45:10] docs {'train': 2087, 'dev': 291, 'test': 567} eras {'train': {'old': 1060, 'unknown': 1, 'new': 1026}, 'dev': {'old': 145, 'new': 146}, 'test': {'old': 285, 'unknown': 2, 'new': 280}}
+[14:45:10] === stage statute
+[14:45:17] statute id: labels 126 train 1826 test 487
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  55%|█████▌    | 57/103 [00:00<00:00, 452.60it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 626.78it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+The `tokenize` method is deprecated, please use `preprocess` instead.
+/Users/Avchalam/Downloads/LexBridge-main/LexBridge-main/src/lexbridge/v2/statute_id.py:215: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  losses_.append(float(loss))
+  ft step 20 loss 3.096 (34s)
+  ft step 40 loss 2.845 (69s)
+  ft step 60 loss 2.769 (102s)
+  ft step 80 loss 2.794 (136s)
+  ft step 100 loss 2.764 (171s)
+  ft step 120 loss 2.691 (205s)
+  ft step 140 loss 2.754 (242s)
+  ft step 160 loss 2.750 (275s)
+  ft step 180 loss 2.623 (309s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.82it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.81it/s]
+[14:50:53] fine-tuned {'case_pairs': 4000, 'mapping_pairs': 444, 'epochs': 1, 'steps': 186, 'first_loss': 3.234, 'last_loss': 2.535, 'seconds': 318}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5851.62it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 8101.97it/s]
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 3 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 6 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 23 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 24 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 33 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 32 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 38 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 40 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 41 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 48 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 49 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 47 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 64 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 66 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 59 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 72 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 62 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 73 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 87 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 93 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 102 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 103 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 99 is present in all training examples.
+  warnings.warn(
+/Users/Avchalam/miniconda3/lib/python3.13/site-packages/sklearn/multiclass.py:90: UserWarning: Label not 115 is present in all training examples.
+  warnings.warn(
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6597.54it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 8043.14it/s]
+[15:07:19] statute {"bm25": [0.1068, 0.0953], "dense_minilm": [0.1211, 0.1223], "tfidf_lr": [0.5175, 0.4085], "dense_ft_crosscode": [0.2341, 0.1894], "ensemble_v2": [0.4559, 0.3421], "phi3_zero_shot (subset)": [0.22, 0.134], "phi3_from_candidates (subset)": [0.44, 0.3473], "ensemble_v2 (same subset)": [0.43, 0.3276]}
+[15:07:20] all done

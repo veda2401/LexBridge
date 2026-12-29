@@ -1,0 +1,7 @@
+[14:25:52] docs {'train': 2087, 'dev': 291, 'test': 567} eras {'train': {'old': 1060, 'unknown': 1, 'new': 1026}, 'dev': {'old': 145, 'new': 146}, 'test': {'old': 285, 'unknown': 2, 'new': 280}}
+[14:25:52] === stage resolver
+[14:25:55] one examples 8010 1164 2174 Counter({'IPC': 987, 'BNS': 724, 'CrPC': 263, 'BNSS': 197, 'IEA': 3})
+[14:30:48] one {"date_only": [0.7489, 0.3346], "rules_lexbridge_v1": [0.8703, 0.7548], "ml_resolver_v2": [0.9798, 0.8787], "phi3_zero_shot (subset)": [0.4867, 0.3698], "ml_resolver_v2 (same subset)": [0.9867, 0.9791], "rules_lexbridge_v1 (same subset)": [0.8467, 0.815]}
+[14:30:52] hard examples 8010 1164 2174 Counter({'IPC': 987, 'BNS': 724, 'CrPC': 263, 'BNSS': 197, 'IEA': 3})
+[14:32:19] hard {"date_only": [0.7489, 0.3346], "rules_lexbridge_v1": [0.8707, 0.7561], "ml_resolver_v2": [0.9816, 0.8801], "phi3_zero_shot (subset)": [0.5067, 0.3868], "ml_resolver_v2 (same subset)": [0.9867, 0.9791], "rules_lexbridge_v1 (same subset)": [0.84, 0.8129]}
+[14:32:44] all done

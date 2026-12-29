@@ -1,0 +1,72 @@
+{
+  "full": {
+    "n": 2174,
+    "accuracy": 0.9816,
+    "macro_f1": 0.8801,
+    "acc_collision_numbers": 0.9801,
+    "n_collision": 1304,
+    "acc_new_codes": 0.9859,
+    "n_new": 921,
+    "unresolved_rate": 0.0
+  },
+  "tfidf_only": {
+    "n": 2174,
+    "accuracy": 0.7815,
+    "macro_f1": 0.6247,
+    "acc_collision_numbers": 0.7745,
+    "n_collision": 1304,
+    "acc_new_codes": 0.8056,
+    "n_new": 921,
+    "unresolved_rate": 0.0
+  },
+  "structured_only": {
+    "n": 2174,
+    "accuracy": 0.971,
+    "macro_f1": 0.8669,
+    "acc_collision_numbers": 0.964,
+    "n_collision": 1304,
+    "acc_new_codes": 0.9663,
+    "n_new": 921,
+    "unresolved_rate": 0.0
+  },
+  "number_prior_only (p_act|num)": {
+    "n": 2174,
+    "accuracy": 0.9462,
+    "macro_f1": 0.8407,
+    "acc_collision_numbers": 0.9402,
+    "n_collision": 1304,
+    "acc_new_codes": 0.9468,
+    "n_new": 921,
+    "unresolved_rate": 0.0
+  },
+  "prior+era (p_act|num,era + era)": {
+    "n": 2174,
+    "accuracy": 0.9641,
+    "macro_f1": 0.863,
+    "acc_collision_numbers": 0.9617,
+    "n_collision": 1304,
+    "acc_new_codes": 0.9707,
+    "n_new": 921,
+    "unresolved_rate": 0.0
+  },
+  "full_minus_priors": {
+    "n": 2174,
+    "accuracy": 0.942,
+    "macro_f1": 0.7889,
+    "acc_collision_numbers": 0.9379,
+    "n_collision": 1304,
+    "acc_new_codes": 0.9761,
+    "n_new": 921,
+    "unresolved_rate": 0.0
+  },
+  "full_minus_tfidf": {
+    "n": 2174,
+    "accuracy": 0.971,
+    "macro_f1": 0.8669,
+    "acc_collision_numbers": 0.964,
+    "n_collision": 1304,
+    "acc_new_codes": 0.9663,
+    "n_new": 921,
+    "unresolved_rate": 0.0
+  }
+}
